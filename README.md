@@ -2,7 +2,7 @@
 
 NutriVision AI is a deep learning-powered food recognition and nutritional analysis system.
 
-> **Phase 1 (Current):** Dataset preparation, MobileNetV3-Small transfer learning, and evaluation pipeline (`backend/`). The `frontend/` directory is reserved as a placeholder for the upcoming UI phase.
+> **Phase 2 (Current):** Food inference (`predict.py`), USDA-referenced nutritional database & calculation engine (`nutrition.py`), curated health benefits & rule-based recommendations (`recommendations.py`), integrated pipeline + CLI (`pipeline.py`), and `pytest` suite (`backend/tests/`). The `frontend/` directory remains a placeholder for Phase 3.
 
 ## Project Structure
 
@@ -62,3 +62,16 @@ For GPU training in Google Colab, open `backend/notebooks/training.ipynb`.
 - **Test Accuracy:** `0.7976` (79.76% on 2,500 held-out images)
 - **Macro F1-Score:** `0.7980`
 - **Macro Precision / Recall:** `0.7998` / `0.7976`
+
+## Phase 2: Inference, Nutrition, Recommendations & Tests
+
+```bash
+# Run CLI demonstration on a test image
+PYTHONPATH=backend .venv/bin/python -m src.pipeline \
+  --image backend/data/food101_subset/test/grilled_salmon/grilled_salmon_024500.jpg \
+  --portion 180 \
+  --goal "Muscle gain"
+
+# Run backend unit and integration tests
+PYTHONPATH=backend .venv/bin/python -m pytest backend/tests -v
+```

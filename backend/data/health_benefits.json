@@ -1,0 +1,288 @@
+{
+  "caesar_salad": {
+    "food_name": "Caesar Salad",
+    "benefits": [
+      "Romaine lettuce provides vitamin A (beta-carotene), vitamin K, and folate with very few calories.",
+      "Parmesan cheese contributes bioavailable calcium and small amounts of complete protein.",
+      "Contains dietary fibre from leafy greens that supports digestive regularity."
+    ],
+    "key_nutrients": [
+      "Vitamin A & Vitamin K (bone and vision support)",
+      "Folate (cellular metabolism)",
+      "Calcium (from Parmesan cheese)"
+    ],
+    "nutritional_concerns": [
+      "Creamy Caesar dressing can add significant saturated fat, calories, and sodium.",
+      "Refined croutons contribute fast-digesting carbohydrates with minimal fibre."
+    ],
+    "healthier_preparation": [
+      "Request dressing on the side or use a lighter yogurt-based Caesar dressing.",
+      "Add grilled chicken breast, chickpeas, or boiled eggs to boost protein.",
+      "Swap white-bread croutons for whole-grain croutons or toasted nuts."
+    ],
+    "consumption_recommendations": [
+      "Works well as a starter or light meal when paired with a lean protein source."
+    ],
+    "sources": [
+      "USDA FoodData Central (https://fdc.nal.usda.gov/)",
+      "Harvard T.H. Chan School of Public Health — The Nutrition Source"
+    ]
+  },
+  "french_fries": {
+    "food_name": "French Fries",
+    "benefits": [
+      "Potatoes naturally supply potassium, vitamin C, and vitamin B6.",
+      "Provides quick-release carbohydrates for immediate energy.",
+      "Retains modest dietary fibre when prepared with potato skins."
+    ],
+    "key_nutrients": [
+      "Potassium (electrolyte balance)",
+      "Vitamin B6 (energy metabolism)",
+      "Carbohydrates (energy source)"
+    ],
+    "nutritional_concerns": [
+      "Deep frying increases total fat and energy density substantially.",
+      "Added salt can contribute to high sodium intake.",
+      "Low protein content makes it less satiating on its own."
+    ],
+    "healthier_preparation": [
+      "Bake or air-fry potato wedges with a light brush of olive oil instead of deep-frying.",
+      "Keep the potato skin on to retain extra fibre and micronutrients.",
+      "Season with herbs, garlic powder, or paprika to reduce added salt."
+    ],
+    "consumption_recommendations": [
+      "Best enjoyed in moderate portions alongside a lean protein and non-starchy vegetables."
+    ],
+    "sources": [
+      "USDA FoodData Central (https://fdc.nal.usda.gov/)",
+      "WHO Healthy Diet Guidelines"
+    ]
+  },
+  "fried_rice": {
+    "food_name": "Fried Rice",
+    "benefits": [
+      "Provides accessible carbohydrates for sustained physical or mental activity.",
+      "When cooked with mixed vegetables and egg, contributes B vitamins, choline, and small amounts of fibre.",
+      "Moderate calorie density compared with many deep-fried fast foods."
+    ],
+    "key_nutrients": [
+      "Carbohydrates (primary energy)",
+      "B Vitamins & Choline (when egg is included)",
+      "Trace minerals from mixed vegetables"
+    ],
+    "nutritional_concerns": [
+      "Soy sauce and seasoning mixes often make restaurant fried rice high in sodium.",
+      "White rice is lower in dietary fibre than brown rice or whole grains.",
+      "Restaurant versions may use generous amounts of cooking oil."
+    ],
+    "healthier_preparation": [
+      "Use brown rice, quinoa, or a 50/50 white-and-cauliflower rice blend to increase fibre.",
+      "Add extra non-starchy vegetables (peas, carrots, bell peppers, broccoli) and lean protein (tofu, shrimp, or chicken).",
+      "Use low-sodium soy sauce and measure cooking oil carefully."
+    ],
+    "consumption_recommendations": [
+      "Pair with a side of steamed greens or lean protein to balance the carbohydrate-heavy profile."
+    ],
+    "sources": [
+      "USDA FoodData Central (https://fdc.nal.usda.gov/)",
+      "Harvard T.H. Chan School of Public Health — Whole Grains"
+    ]
+  },
+  "grilled_salmon": {
+    "food_name": "Grilled Salmon",
+    "benefits": [
+      "Rich source of high-quality complete protein supporting muscle repair and satiety.",
+      "Provides marine omega-3 fatty acids (EPA and DHA), which support cardiovascular and brain health.",
+      "Supplies vitamin D, vitamin B12, and selenium."
+    ],
+    "key_nutrients": [
+      "Complete Protein (~22g per 100g)",
+      "Omega-3 Fatty Acids (EPA & DHA)",
+      "Vitamin D, Vitamin B12 & Selenium"
+    ],
+    "nutritional_concerns": [
+      "Contains negligible dietary fibre and carbohydrates on its own.",
+      "Heavy glazes or butter sauces can add excess sugar, saturated fat, or sodium."
+    ],
+    "healthier_preparation": [
+      "Grill, bake, or pan-sear with lemon, herbs, and garlic instead of heavy cream or sugary glazes.",
+      "Avoid charring the fish at excessively high temperatures."
+    ],
+    "consumption_recommendations": [
+      "Pair with fibre-rich vegetables (asparagus, broccoli) and a whole grain (quinoa or brown rice) for a balanced meal."
+    ],
+    "sources": [
+      "USDA FoodData Central (https://fdc.nal.usda.gov/)",
+      "American Heart Association — Fish and Omega-3 Fatty Acids"
+    ]
+  },
+  "hamburger": {
+    "food_name": "Hamburger",
+    "benefits": [
+      "Beef patty supplies complete protein, heme iron, zinc, and vitamin B12.",
+      "Provides substantial energy and protein in a single portable serving.",
+      "Adding lettuce, tomato, and onion contributes small amounts of vitamins and fibre."
+    ],
+    "key_nutrients": [
+      "Complete Protein",
+      "Heme Iron & Zinc (oxygen transport and immune function)",
+      "Vitamin B12"
+    ],
+    "nutritional_concerns": [
+      "Can be high in saturated fat and sodium, especially with cheese, bacon, or processed sauces.",
+      "Refined white buns offer limited dietary fibre."
+    ],
+    "healthier_preparation": [
+      "Choose leaner ground beef (e.g., 90% lean) or a grilled chicken/turkey/plant-based patty.",
+      "Use a whole-wheat bun and load up on fresh lettuce, tomato, and onions.",
+      "Limit high-sodium sauces and skip extra cheese or bacon."
+    ],
+    "consumption_recommendations": [
+      "Pair with a side salad or steamed vegetables instead of deep-fried sides."
+    ],
+    "sources": [
+      "USDA FoodData Central (https://fdc.nal.usda.gov/)",
+      "American Heart Association — Saturated Fat"
+    ]
+  },
+  "ice_cream": {
+    "food_name": "Ice Cream",
+    "benefits": [
+      "Dairy-based ice cream provides small amounts of calcium and phosphorus.",
+      "Supplies quick energy from carbohydrates and fats.",
+      "Can fit into an overall balanced diet when consumed mindfully as an occasional treat."
+    ],
+    "key_nutrients": [
+      "Calcium (from dairy)",
+      "Simple Sugars (rapid energy)",
+      "Dairy Fat"
+    ],
+    "nutritional_concerns": [
+      "High in added sugars (~21g per 100g) and saturated fat with very low protein and fibre.",
+      "Easy to overconsume because it is energy-dense and minimally satiating."
+    ],
+    "healthier_preparation": [
+      "Choose smaller single-scoop portions or lower-sugar frozen yogurt / fruit-based sorbets.",
+      "Top with fresh berries or a small sprinkle of nuts instead of sugary syrups or candy."
+    ],
+    "consumption_recommendations": [
+      "Best treated as an occasional dessert in a measured portion rather than a daily staple."
+    ],
+    "sources": [
+      "USDA FoodData Central (https://fdc.nal.usda.gov/)",
+      "WHO Guideline: Sugars Intake for Adults and Children"
+    ]
+  },
+  "omelette": {
+    "food_name": "Omelette",
+    "benefits": [
+      "Eggs provide high-biological-value complete protein containing all essential amino acids.",
+      "Rich in choline, vitamin B12, riboflavin, and fat-soluble vitamins (A and D).",
+      "Very low in carbohydrates and sugar, supporting steady blood glucose levels."
+    ],
+    "key_nutrients": [
+      "Complete Protein (~10.6g per 100g)",
+      "Choline (brain and cell membrane health)",
+      "Vitamin B12, Riboflavin & Vitamin D"
+    ],
+    "nutritional_concerns": [
+      "Contains zero dietary fibre on its own.",
+      "Adding excessive butter, cheese, or processed meats increases saturated fat and sodium."
+    ],
+    "healthier_preparation": [
+      "Fold in spinach, bell peppers, mushrooms, and tomatoes to add fibre and antioxidants.",
+      "Cook in a non-stick pan with a small amount of olive oil instead of heavy butter."
+    ],
+    "consumption_recommendations": [
+      "Pair with whole-grain toast or fresh fruit for a balanced, high-satiety breakfast."
+    ],
+    "sources": [
+      "USDA FoodData Central (https://fdc.nal.usda.gov/)",
+      "Harvard T.H. Chan School of Public Health — Eggs"
+    ]
+  },
+  "pancakes": {
+    "food_name": "Pancakes",
+    "benefits": [
+      "Provides readily available carbohydrates for morning energy.",
+      "Prepared with milk and eggs, offering modest protein, calcium, and B vitamins.",
+      "Easy to customize with whole grains, fruit, or protein additions."
+    ],
+    "key_nutrients": [
+      "Carbohydrates (energy)",
+      "B Vitamins & Iron (from enriched flour)",
+      "Calcium (from milk)"
+    ],
+    "nutritional_concerns": [
+      "Traditional white-flour pancakes are low in fibre and moderate-to-high in sodium.",
+      "Adding butter and maple syrup sharply increases added sugar and calories."
+    ],
+    "healthier_preparation": [
+      "Use whole-wheat flour, oat flour, or mashed banana in the batter to boost fibre.",
+      "Top with fresh berries and Greek yogurt instead of heavy syrup and butter."
+    ],
+    "consumption_recommendations": [
+      "Pair with a protein source (such as eggs or Greek yogurt) to improve satiety."
+    ],
+    "sources": [
+      "USDA FoodData Central (https://fdc.nal.usda.gov/)",
+      "Harvard T.H. Chan School of Public Health — Healthy Breakfast"
+    ]
+  },
+  "pizza": {
+    "food_name": "Pizza",
+    "benefits": [
+      "Cheese provides protein and calcium, while tomato sauce supplies lycopene and vitamin C.",
+      "Provides a mix of all three macronutrients (carbohydrates, protein, and fat).",
+      "Can be a balanced meal when topped with vegetables and moderate cheese."
+    ],
+    "key_nutrients": [
+      "Calcium & Protein (from mozzarella)",
+      "Lycopene (antioxidant from cooked tomato sauce)",
+      "Carbohydrates (from crust)"
+    ],
+    "nutritional_concerns": [
+      "Often high in sodium (~598mg per 100g) and saturated fat, especially with processed meat toppings.",
+      "Refined-flour crust is relatively low in dietary fibre."
+    ],
+    "healthier_preparation": [
+      "Choose thin-crust or whole-wheat crust and load up on vegetable toppings (spinach, mushrooms, peppers).",
+      "Request lighter cheese and avoid processed meats like pepperoni or sausage."
+    ],
+    "consumption_recommendations": [
+      "Limit to 1–2 slices paired with a large leafy green salad to add fibre and volume."
+    ],
+    "sources": [
+      "USDA FoodData Central (https://fdc.nal.usda.gov/)",
+      "American Heart Association — Sodium Reduction"
+    ]
+  },
+  "samosa": {
+    "food_name": "Samosa",
+    "benefits": [
+      "Spiced potato and pea filling provides plant-based carbohydrates, potassium, and modest fibre.",
+      "Traditional spices (cumin, coriander, turmeric, ginger) contribute aromatic phytonutrients.",
+      "Energy-dense snack that provides quick fuel."
+    ],
+    "key_nutrients": [
+      "Carbohydrates & Potassium (from potatoes)",
+      "Dietary Fibre (from peas and potato)",
+      "Culinary Spices (phytonutrients)"
+    ],
+    "nutritional_concerns": [
+      "Deep-fried refined-flour pastry shell makes it high in total fat and calories.",
+      "Low protein content and moderate-to-high sodium."
+    ],
+    "healthier_preparation": [
+      "Bake or air-fry samosas instead of deep-frying to cut fat content substantially.",
+      "Use whole-wheat flour for the outer pastry and add extra green peas or lentils to the filling."
+    ],
+    "consumption_recommendations": [
+      "Enjoy as an occasional snack (1–2 pieces) paired with mint-coriander chutney and a protein-rich side."
+    ],
+    "sources": [
+      "USDA FoodData Central / IFCT Reference (https://fdc.nal.usda.gov/)",
+      "ICMR-NIN Dietary Guidelines for Indians"
+    ]
+  }
+}
