@@ -1,77 +1,78 @@
 # NutriVision-AI
 
-NutriVision AI is a deep learning-powered food recognition and nutritional analysis system.
+**NutriVision AI** is an end-to-end AI-powered food recognition and nutritional analysis system built with PyTorch (MobileNetV3-Small), a USDA/IFCT-referenced nutritional calculation engine, a rule-based dietary recommendation engine, and a Streamlit dashboard.
 
-> **Phase 2 (Current):** Food inference (`predict.py`), USDA-referenced nutritional database & calculation engine (`nutrition.py`), curated health benefits & rule-based recommendations (`recommendations.py`), integrated pipeline + CLI (`pipeline.py`), and `pytest` suite (`backend/tests/`). The `frontend/` directory remains a placeholder for Phase 3.
+## Problem Statement & Objectives
 
-## Project Structure
+Tracking daily nutrition manually is tedious, while pure generative AI tools can hallucinate calorie counts. NutriVision AI separates **visual food classification** (CNN) from **deterministic nutritional calculation** (reference database + portion math):
 
-```text
-NutriVision-AI/
-├── backend/
-│   ├── data/                  # Downloaded 10-class Food-101 subset (gitignored)
-│   ├── models/                # Saved weights (.pth, gitignored) + class_names.json & model_config.json
-│   ├── notebooks/
-│   │   └── training.ipynb     # Google Colab-compatible training & evaluation notebook
-│   ├── results/               # Plots and evaluation metrics (metrics.json, confusion_matrix.png, etc.)
-│   ├── src/
-│   │   ├── __init__.py
-│   │   ├── dataset.py         # Efficient 10-class Food-101 download, splits, transforms, visualizations
-│   │   ├── model.py           # MobileNetV3-Small transfer learning & device detection (CUDA/MPS/CPU)
-│   │   ├── train.py           # Training loop, early stopping, fine-tuning, model/config export
-│   │   └── evaluate.py        # Held-out test evaluation, classification report, confusion matrix
-│   └── requirements.txt
-├── frontend/                  # Placeholder for future frontend application
-├── .gitignore
-├── LICENSE
-└── README.md
+1. Classify a food image into 1 of 10 supported Food-101 categories using transfer learning (`MobileNetV3-Small`).
+2. Scale calories, macronutrients, fibre, sugar, and sodium from credible reference data based on a user-specified or default portion size.
+3. Provide evidence-based health benefits and explainable, goal-based dietary recommendations.
+
+## System Architecture
+
+```mermaid
+flowchart LR
+    A["Food Image (JPG/PNG)"] --> B["RGB Preprocessing (224x224)"]
+    B --> C["MobileNetV3-Small (PyTorch)"]
+    C --> D["Top-3 Predictions + Confidence"]
+    D --> E["Optional Manual Override"]
+    E --> F["Portion Size (g)"]
+    F --> G["Nutrition Database (USDA/IFCT)"]
+    G --> H["Scaled Nutrients + 4/4/9 Macro Split"]
+    H --> I["Health Benefits + Rule-Based Recommendations"]
 ```
 
-## Target Food-101 Categories (10 Classes)
+## Technology Stack
 
-Pizza, Hamburger, French fries, Fried rice, Omelette, Pancakes, Ice cream, Samosa, Caesar salad, and Grilled salmon.
+- **ML & Backend:** Python 3.11, PyTorch, Torchvision, NumPy, Pandas, Scikit-learn, Matplotlib, Seaborn, Pillow
+- **Frontend:** Streamlit, Plotly
+- **Testing:** Pytest (`backend/tests/` + Streamlit `AppTest`)
 
-- **Train / Val split:** 300 images/class from the official Food-101 `train` split, stratified 80%/20% into **240 train** and **60 val** per class (2,400 train / 600 val).
-- **Test split:** All **250 images/class** from the official Food-101 `test` split (2,500 test images, zero data leakage).
+## Dataset & Model Performance
 
-## Setup & Execution
+- **Dataset:** 10-class subset of Food-101 (`caesar_salad`, `french_fries`, `fried_rice`, `grilled_salmon`, `hamburger`, `ice_cream`, `omelette`, `pancakes`, `pizza`, `samosa`)
+- **Splits:** 2,400 train / 600 validation / 2,500 held-out official test images
+- **Model:** `MobileNetV3-Small` pretrained on ImageNet-1K (8 frozen-backbone epochs + 2 fine-tuning epochs on Apple MPS in 76.4s)
+- **Actual Evaluation Metrics (2,500 test images):**
+  - Validation Accuracy: **77.50%**
+  - Test Accuracy: **79.76%**
+  - Macro F1-Score: **0.7980**
+  - Macro Precision / Recall: **0.7998** / **0.7976**
+
+> **Note:** Trained model weights (`backend/models/food_model.pth`) and dataset images (`backend/data/food101_subset/`) are excluded from Git via `.gitignore`. Run the training commands below (or `backend/notebooks/training.ipynb` on Google Colab) to regenerate them locally.
+
+## Installation & Execution
 
 ```bash
-# 1. Create and activate a Python 3.11 virtual environment
+# 1. Create and activate Python 3.11 virtual environment
 python3.11 -m venv .venv
 source .venv/bin/activate
 
-# 2. Install backend dependencies
-pip install -r backend/requirements.txt
+# 2. Install backend & frontend dependencies
+.venv/bin/python -m pip install -r backend/requirements.txt
+.venv/bin/python -m pip install -r frontend/requirements.txt
 
-# 3. Prepare dataset, splits, and exploratory visualizations
-PYTHONPATH=backend python -m src.dataset --data-dir backend/data/food101_subset --results-dir backend/results
+# 3. (Optional) Download dataset, train, and evaluate
+PYTHONPATH=backend .venv/bin/python -m src.dataset --data-dir backend/data/food101_subset --results-dir backend/results
+PYTHONPATH=backend .venv/bin/python -m src.train --data-dir backend/data/food101_subset --models-dir backend/models --results-dir backend/results
+PYTHONPATH=backend .venv/bin/python -m src.evaluate --data-dir backend/data/food101_subset --models-dir backend/models --results-dir backend/results
 
-# 4. Train MobileNetV3-Small (8 frozen-backbone epochs + 2 fine-tuning epochs)
-PYTHONPATH=backend python -m src.train --data-dir backend/data/food101_subset --models-dir backend/models --results-dir backend/results
-
-# 5. Evaluate on the held-out test set
-PYTHONPATH=backend python -m src.evaluate --data-dir backend/data/food101_subset --models-dir backend/models --results-dir backend/results
-```
-
-For GPU training in Google Colab, open `backend/notebooks/training.ipynb`.
-
-## Phase 1 Results (MobileNetV3-Small on Apple MPS)
-
-- **Best Validation Accuracy:** `0.7750` (77.50%)
-- **Test Accuracy:** `0.7976` (79.76% on 2,500 held-out images)
-- **Macro F1-Score:** `0.7980`
-- **Macro Precision / Recall:** `0.7998` / `0.7976`
-
-## Phase 2: Inference, Nutrition, Recommendations & Tests
-
-```bash
-# Run CLI demonstration on a test image
+# 4. Run Backend CLI Demonstration
 PYTHONPATH=backend .venv/bin/python -m src.pipeline \
   --image backend/data/food101_subset/test/grilled_salmon/grilled_salmon_024500.jpg \
   --portion 180 \
   --goal "Muscle gain"
 
-# Run backend unit and integration tests
+# 5. Launch Streamlit Frontend
+PYTHONPATH=backend .venv/bin/python -m streamlit run frontend/app.py
+
+# 6. Run All Tests
 PYTHONPATH=backend .venv/bin/python -m pytest backend/tests -v
 ```
+
+## Known Limitations & Future Enhancements
+
+- **Limitations:** Recognizes a single dominant food item from 10 supported categories; cannot estimate food weight, hidden ingredients, or cooking oil from an image; softmax confidence does not guarantee out-of-distribution detection.
+- **Future Enhancements:** Multi-item food detection, expanded Food-101/Indian food coverage, and optional Grad-CAM visual explanations.
