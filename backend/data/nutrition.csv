@@ -1,0 +1,11 @@
+food_id,food_name,calories_per_100g,protein_per_100g,carbohydrates_per_100g,fat_per_100g,fiber_per_100g,sugar_per_100g,sodium_mg_per_100g,default_serving_size_g,nutrition_source,source_url,preparation_assumption
+caesar_salad,Caesar Salad,184,7.4,7.2,14.1,1.5,1.8,412,200,USDA FoodData Central (Salad Caesar with romaine dressing and parmesan),https://fdc.nal.usda.gov/,Romaine lettuce with creamy Caesar dressing parmesan cheese and croutons without grilled chicken
+french_fries,French Fries,312,3.4,41.4,14.7,3.8,0.3,210,150,USDA FoodData Central (Potatoes french fried all types salt added),https://fdc.nal.usda.gov/,Deep-fried potato strips in vegetable oil lightly salted
+fried_rice,Fried Rice,163,4.3,23.8,5.6,0.9,0.8,386,250,USDA FoodData Central (Rice fried without meat),https://fdc.nal.usda.gov/,Pan-fried white rice with mixed vegetables egg and soy sauce
+grilled_salmon,Grilled Salmon,206,22.1,0.0,12.4,0.0,0.0,59,170,USDA FoodData Central (Fish salmon Atlantic farmed cooked dry heat),https://fdc.nal.usda.gov/,Plain grilled Atlantic salmon fillet cooked with dry heat and minimal added fat
+hamburger,Hamburger,254,13.1,24.8,11.2,1.2,4.2,497,180,USDA FoodData Central (Hamburger single patty with condiments),https://fdc.nal.usda.gov/,Single beef patty on white bun with standard condiments without cheese or bacon
+ice_cream,Ice Cream,207,3.5,23.6,11.0,0.7,21.2,80,100,USDA FoodData Central (Ice creams vanilla),https://fdc.nal.usda.gov/,Standard dairy vanilla ice cream without toppings or cone
+omelette,Omelette,154,10.6,0.7,11.7,0.0,0.4,155,150,USDA FoodData Central (Egg whole cooked omelet),https://fdc.nal.usda.gov/,Plain whole-egg omelette cooked in a lightly greased pan without cheese filling
+pancakes,Pancakes,227,6.4,28.3,9.7,1.2,6.0,439,150,USDA FoodData Central (Pancakes plain prepared from recipe),https://fdc.nal.usda.gov/,Plain wheat pancakes prepared with milk and egg without butter or syrup topping
+pizza,Pizza,266,11.4,33.3,9.7,2.3,3.6,598,200,USDA FoodData Central (Pizza cheese regular crust),https://fdc.nal.usda.gov/,Regular-crust cheese pizza baked (approx. 2 medium slices)
+samosa,Samosa,262,4.7,24.0,16.5,2.1,1.6,423,120,USDA FoodData Central / IFCT Reference (Samosa vegetable fried),https://fdc.nal.usda.gov/,Deep-fried pastry shell filled with spiced potatoes and green peas (approx. 2 pieces)

@@ -229,6 +229,8 @@ __marimo__/
 # NutriVision AI datasets & model weights (do not commit large binaries/data)
 backend/data/*
 !backend/data/.gitkeep
+!backend/data/nutrition.csv
+!backend/data/health_benefits.json
 backend/models/*.pth
 backend/models/*.pt
 backend/models/*.onnx
