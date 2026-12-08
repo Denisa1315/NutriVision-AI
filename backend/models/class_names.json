@@ -1,0 +1,50 @@
+{
+  "classes": [
+    "caesar_salad",
+    "french_fries",
+    "fried_rice",
+    "grilled_salmon",
+    "hamburger",
+    "ice_cream",
+    "omelette",
+    "pancakes",
+    "pizza",
+    "samosa"
+  ],
+  "class_to_idx": {
+    "caesar_salad": 0,
+    "french_fries": 1,
+    "fried_rice": 2,
+    "grilled_salmon": 3,
+    "hamburger": 4,
+    "ice_cream": 5,
+    "omelette": 6,
+    "pancakes": 7,
+    "pizza": 8,
+    "samosa": 9
+  },
+  "idx_to_class": {
+    "0": "caesar_salad",
+    "1": "french_fries",
+    "2": "fried_rice",
+    "3": "grilled_salmon",
+    "4": "hamburger",
+    "5": "ice_cream",
+    "6": "omelette",
+    "7": "pancakes",
+    "8": "pizza",
+    "9": "samosa"
+  },
+  "display_names": {
+    "caesar_salad": "Caesar Salad",
+    "french_fries": "French Fries",
+    "fried_rice": "Fried Rice",
+    "grilled_salmon": "Grilled Salmon",
+    "hamburger": "Hamburger",
+    "ice_cream": "Ice Cream",
+    "omelette": "Omelette",
+    "pancakes": "Pancakes",
+    "pizza": "Pizza",
+    "samosa": "Samosa"
+  }
+}

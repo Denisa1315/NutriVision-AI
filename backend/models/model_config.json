@@ -1,0 +1,32 @@
+{
+  "architecture": "mobilenet_v3_small",
+  "pretrained_weights": "MobileNet_V3_Small_Weights.IMAGENET1K_V1",
+  "num_classes": 10,
+  "image_size": 224,
+  "normalization": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "training": {
+    "epochs_requested": 8,
+    "fine_tune_epochs": 2,
+    "epochs_completed": 10,
+    "batch_size": 32,
+    "lr": 0.001,
+    "fine_tune_lr": 0.0001,
+    "optimizer": "Adam",
+    "loss": "CrossEntropyLoss",
+    "seed": 42,
+    "device": "mps",
+    "best_val_accuracy": 0.775,
+    "training_time_seconds": 76.38
+  }
+}

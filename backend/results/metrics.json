@@ -1,0 +1,82 @@
+{
+  "test_samples": 2500,
+  "accuracy": 0.7976,
+  "macro_f1": 0.798,
+  "macro_precision": 0.7998,
+  "macro_recall": 0.7976,
+  "classification_report": {
+    "Caesar Salad": {
+      "precision": 0.8429752066115702,
+      "recall": 0.816,
+      "f1-score": 0.8292682926829268,
+      "support": 250.0
+    },
+    "French Fries": {
+      "precision": 0.9169960474308301,
+      "recall": 0.928,
+      "f1-score": 0.9224652087475149,
+      "support": 250.0
+    },
+    "Fried Rice": {
+      "precision": 0.7829457364341085,
+      "recall": 0.808,
+      "f1-score": 0.7952755905511811,
+      "support": 250.0
+    },
+    "Grilled Salmon": {
+      "precision": 0.6964980544747081,
+      "recall": 0.716,
+      "f1-score": 0.7061143984220908,
+      "support": 250.0
+    },
+    "Hamburger": {
+      "precision": 0.7338403041825095,
+      "recall": 0.772,
+      "f1-score": 0.7524366471734892,
+      "support": 250.0
+    },
+    "Ice Cream": {
+      "precision": 0.8744939271255061,
+      "recall": 0.864,
+      "f1-score": 0.869215291750503,
+      "support": 250.0
+    },
+    "Omelette": {
+      "precision": 0.6359832635983264,
+      "recall": 0.608,
+      "f1-score": 0.621676891615542,
+      "support": 250.0
+    },
+    "Pancakes": {
+      "precision": 0.7419354838709677,
+      "recall": 0.828,
+      "f1-score": 0.782608695652174,
+      "support": 250.0
+    },
+    "Pizza": {
+      "precision": 0.9427312775330396,
+      "recall": 0.856,
+      "f1-score": 0.8972746331236897,
+      "support": 250.0
+    },
+    "Samosa": {
+      "precision": 0.8297872340425532,
+      "recall": 0.78,
+      "f1-score": 0.8041237113402062,
+      "support": 250.0
+    },
+    "accuracy": 0.7976,
+    "macro avg": {
+      "precision": 0.7998186535304119,
+      "recall": 0.7976,
+      "f1-score": 0.7980459361059318,
+      "support": 2500.0
+    },
+    "weighted avg": {
+      "precision": 0.7998186535304119,
+      "recall": 0.7976,
+      "f1-score": 0.7980459361059319,
+      "support": 2500.0
+    }
+  }
+}
